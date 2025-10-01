@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiRedSocial</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    <header>
+        <div class="logo">Facebuuk</div>
+        <nav>
+            <ul>
+                <li><a id="inicio" onclick="mostrarContenido('inicio')">Inicio</a></li>
+                <li><a id="perfil" onclick="mostrarContenido('perfil')">Perfil</a></li>
+                <li><a id="mensajes" onclick="mostrarContenido('mensajes')">Mensajes (0)</a></li>
+                <li><a id="solicitudes" onclick="mostrarContenido('solicitudes')">Solicitudes (1)</a></li>
+                <li><a id="notificaciones" onclick="mostrarContenido('notificaciones')">Notificaciones (5)</a></li>
+                <li><a id="configuracion" onclick="mostrarContenido('configuracion')">Configuración</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <aside class="sidebar-left">
+            <h2>Tendencias</h2>
+            <ul class="tendencias-list">
+
+                <li>
+                   <a href="https://tribunacampeche.com/26/protesta-abud-como-rector-de-la-uac/575642/" target="_blank">Protesta Abud como rector de la UAC </a>
+                </li>
+                    <a href="https://tribunacampeche.com/26/protesta-abud-como-rector-de-la-uac/575642/" target="_blank">
+                    <img src="https://tribunacampeche.com/wp-content/uploads/2022/02/IMG-20220225-WA0046.jpg" alt="Abud" class="trending-image">
+                </a>
+
+                <br><br>
+
+                <li>
+                    <a href="https://www.infobae.com/mexico/2025/09/23/cuanto-costaran-los-videojuegos-violentos-en-mexico-con-el-aumento-de-impuestos/" target="_blank">Cuánto costarán los videojuegos violentos en México con el aumento de impuestos</a>
+                        </li>
+                <a href="https://www.infobae.com/mexico/2025/09/23/cuanto-costaran-los-videojuegos-violentos-en-mexico-con-el-aumento-de-impuestos/" target="_blank">
+                    <img src="https://www.infobae.com/resizer/v2/YONOMR26ZRB5ZPII6ULIDYW6UU.png?auth=bd63d377a74a10b2d32a33f89de5cb257cc5e9d40fb48821a1878af7cec7cf22&smart=true&width=992&height=556&quality=85" alt="impuestos" class="trending-image">
+                </a>
+                  
+            </ul>
+        </aside>
+
+        <section id="contenido-principal" class="feed">
+            <h2>Publicaciones</h2>
+            <div class="post">
+                <h4>Master chief</h4>
+                <h5>Nuevo look para verano</h5>
+                <p><img src="https://imgs.search.brave.com/L9DI-dvWYfS6CoKKHpsut_Lau5a91ku4_ctPEEBmy4s/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLmt5/bS1jZG4uY29tL2Vu/dHJpZXMvaWNvbnMv/bWVkaXVtLzAwMC8w/NDAvNTIxLzg2NzUz/MDkuanBn" alt="Chief en playa" class="post-image"></p>
+                <h5>Comentarios (99)</h5>
+            </div>
+            <div class="post">
+                <h4>LEGO LATAM</h4>
+                <h5>Gringos by like</h5>
+                <p><img src="https://imgs.search.brave.com/v6-dNWL5hTbiKZBlcC_qu0B6x3zYtHRGryQap5U7CVE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnJl/ZGQuaXQvZTl3ZDVo/bTJzODNlMS5qcGVn" alt="Meme LEGO" class="post-image"></p>
+                <h5>Comentarios (44)</h5>
+            </div>
+            <div class="post">
+                <h4>Maria del Jesus Perez del Sagrado Corazon</h4>
+                <h5>Con. toda. la. actitud. feliz. inicio. de. semana</h5>
+                <p><img src="https://imgs.search.brave.com/D-zMJ4WrXFhzWmkgwEzhZZ_MQLW0ZfOxlrIqXEYO_tQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vaGlwZXJ0/ZXh0dWFsLmNvbS93/cC1jb250ZW50L3Vw/bG9hZHMvMjAxNC8w/Mi9Mb3MtNS1tZW1l/cy1tJUMzJUExcy0l/QzMlQTlwaWNvcy1x/dWUtbm9zLWhhLWRl/amFkby1NJUMzJUE5/eGljby0yLTgwMHg0/MDkuanBnP3Jlc2l6/ZT03ODAsMzk5JnF1/YWxpdHk9NzAmc3Ry/aXA9YWxsJnNzbD0x" alt="Meme Tía" class="post-image"></p>
+                <h5>Comentarios (8)</h5>
+            </div>
+        </section>
+
+        <aside class="sidebar-right">
+            <h2>Amigos</h2>
+            <ul class="amigos-list">
+                <li><a href="#" onclick="mostrarContenido('perfil-wicho')">Wicho Ortega</a></li>
+                <img src="https://tse3.mm.bing.net/th/id/OIP.BeH0R6gugGx0qqmeK3Bk1wHaIJ?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Wicho Ortega" class="friend-avatar">
+                <br><br>
+
+                <li><a href="#">Potosino</a></li>
+                <img src="https://www.pupvine.com/wp-content/uploads/2022/07/19-Schnauzer-Colors-That-Your-Heart-Is-Longing-For-With-Pictures.jpg" alt="Potosino" class="friend-avatar">
+                <br><br>
+
+                <li><a href="#">Espantaviejas5000</a></li>
+                <img src="https://staticg.sportskeeda.com/editor/2022/06/fe98b-16557252449881-1920.jpg" alt="Espantaviejas5000" class="friend-avatar">
+            </ul>
+        </aside>
+    </main>
+
+    <button class="chat-button" onclick="toggleChat()">💬</button>
+    <div class="chat-window" id="chat-window">
+        <header class="chat-header">Chat</header>
+        <div class="messages"></div>
+        <input type="text" placeholder="Escribe un mensaje..." class="chat-input">
+    </div>
+
+    <footer>
+        <p>&copy; Facebuuk.2025</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+/* Limpieza inicial y tipografía */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: ROBOTO, sans-serif;
+    line-height: 1.6;
+    position: relative;
+    background-color: #72a6f4; /* Fondo general más claro */
+}
+
+/* Estilos de Header */
+header {
+    background-color: #001eff;
+    color: #fdfdfd;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 2rem;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+}
+
+header nav ul li {
+    margin: 0 10px;
+}
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+    padding: 5px 8px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+header nav ul li a:hover {
+    background-color: #001aff;
+}
+
+/* Layout Principal (Flexbox) */
+main {
+    display: flex;
+    margin: 20px auto;
+    max-width: 1200px; /* Limitar el ancho para centrar */
+    gap: 20px; /* Espacio entre columnas */
+}
+
+/* Estilos de Sidebars (Izquierda y Derecha) */
+.sidebar-left, 
+.sidebar-right {
+    flex: 1; /* Ocupan 1 parte del espacio */
+    padding: 15px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-left h2, .sidebar-right h2 {
+    color: #1d1d1d;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+/* Estilos de Amigos y Tendencias */
+.amigos-list, .tendencias-list {
+    list-style: none;
+    padding: 0;
+}
+
+.amigos-list li, .tendencias-list li {
+    margin-bottom: 20px;
+}
+
+.amigos-list a, .tendencias-list a {
+    text-decoration: none;
+    color: #0b08b6;
+    font-weight: bold;
+    display: block;
+}
+
+.friend-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-top: 5px;
+    display: block;
+}
+
+.trending-image {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    margin-top: 5px;
+    display: block;
+    border-radius: 4px;
+}
+
+/* Feed (Centro de Publicaciones) */
+.feed {
+    flex: 3;
+    padding: 10px;
+}
+
+.feed .post {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.feed .post h4 {
+    color: #323232;
+    margin-bottom: 5px;
+}
+
+.feed .post h5 {
+    color: #606770;
+    margin-top: 5px;
+}
+
+.post-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px 0;
+    border-radius: 4px;
+}
+
+
+/* Estilos de Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #323232;
+    color: #fff;
+    margin-top: 20px;
+}
+
+/* Chat Flotante */
+.chat-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #000000;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    padding: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000; /* Asegura que esté encima de todo */
+}
+
+.chat-window {
+    display: none;
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    width: 300px;
+    height: 400px;
+    background-color: white;
+    border: 1px solid #ccc;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.chat-header {
+    background-color: #0b08b6;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+.chat-window .messages {
+    padding: 10px;
+    flex-grow: 1; /* Ocupa el espacio restante */
+    overflow-y: scroll;
+    background-color: #f5f5f5;
+}
+
+.chat-input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-top: 1px solid #ccc;
+    outline: none;
+}
+
+
+/* Responsive Layout (para pantallas pequeñas) */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+        margin: 10px;
+    }
+
+    .sidebar-left, .sidebar-right {
+        margin: 0 0 20px 0;
+        width: 100%;
+    }
+}
